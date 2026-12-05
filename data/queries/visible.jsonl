@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "open source careers workshop lab number", "user_role": "student", "relevant": ["IIT-2026-020"], "slice": "english"}
+{"qid": "s002", "query": "CSE 3105 TA recruitment deadline", "user_role": "student", "relevant": ["IIT-2026-087"], "slice": "course_code"}
+{"qid": "s003", "query": "শীতকালীন সেমিস্টার ২০২৭ কোর্স নিবন্ধন", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "bangla"}
+{"qid": "s004", "query": "CSE 3106 makeup class room", "user_role": "student", "relevant": ["IIT-2026-165"], "slice": "course_code"}
+{"qid": "s005", "query": "winter semester 2027 registration kobe shuru", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "banglish"}
+{"qid": "s006", "query": "what exam is on 22 December 2026", "user_role": "student", "relevant": ["IIT-2026-096"], "slice": "date"}
+{"qid": "s007", "query": "project report plagiarism percentage koto", "user_role": "student", "relevant": ["IIT-2026-118"], "slice": "banglish"}
+{"qid": "s008", "query": "quotation submission deadline computer accessories 2026", "user_role": "student", "relevant": ["IIT-2026-182"], "slice": "date"}
+{"qid": "s009", "query": "IIT Sports Club annual event registration", "user_role": "student", "relevant": ["IIT-2026-164"], "slice": "english"}
+{"qid": "s010", "query": "লাইব্রেরির বই দেরিতে জমা দিলে জরিমানা কত", "user_role": "student", "relevant": ["IIT-2026-098"], "slice": "bangla→english"}

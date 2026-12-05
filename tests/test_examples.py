@@ -21,9 +21,13 @@ def test_banglish_midterm_question_finds_the_revised_notice(retriever):
 
 
 # 3. Slice gate: one type of question must not get worse than a number you choose.
-#    Remove the skip line and set MIN to protect a slice you improved.
-@pytest.mark.skip(reason="example: set MIN for your slice, then delete this line")
 def test_bangla_slice_does_not_get_worse(retriever):
     MIN = 0.90
     bangla = [q for q in load_queries("visible.jsonl") if q["slice"] == "bangla"]
     assert evaluate(retriever, bangla, k=10).recall >= MIN
+
+
+# 4. Behaviour test: Banglish question about plagiarism limit finds format guideline notice in top 3
+def test_banglish_project_plagiarism_finds_format_guideline(retriever):
+    top3 = [h["doc_id"] for h in retriever.search("project report plagiarism percentage koto", user_role="student", k=3)]
+    assert "IIT-2026-118" in top3
